@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechFest 2026 - College Event Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">TechFest 2026</div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#events">Events & Schedule</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#gallery">Gallery</a></li> 
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section id="home" class="hero">
+   
+    <h1>Welcome to Annual College Festival</h1>
+    <p>Join us for 3 days of coding, culture, music, and innovation.</p>
+    <a href="#register" class="btn">Register Now</a>
+  </section>
+
+  <section id="events" class="container">
+    <h2>Event Listings & Schedule</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="tech">Technical</button>
+      <button class="filter-btn" data-category="cultural">Cultural</button>
+    </div>
+    <div class="event-grid" id="eventGrid">
+ 
+    </div>
+  </section>
+
+
+  <section id="register" class="container bg-light">
+    <h2>Event Registration</h2>
+    <form id="registrationForm" class="form-box">
+      <input type="text" id="studentName" placeholder="Full Name" required />
+      <input type="email" id="studentEmail" placeholder="College Email" required />
+      <select id="eventSelect" required>
+        <option value="">-- Select an Event --</option>
+        <option value="Hackathon 24H">Hackathon 24H</option>
+        <option value="RoboWars">RoboWars</option>
+        <option value="Battle of Bands">Battle of Bands</option>
+        <option value="Dance Mania">Dance Mania</option>
+      </select>
+      <button type="submit" class="btn">Submit Registration</button>
+    </form>
+    <div id="formMessage" class="message"></div>
+  </section>
+
+
+
+  <footer id="contact" class="footer">
+    <h2>Contact Us</h2>
+    <p>Student Activity Center, Main Campus</p>
+    <p>Email: events@college.edu | Phone: +91 98765 43210</p>
+    <p class="copyright">&copy; 2026 College Event Committee</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
